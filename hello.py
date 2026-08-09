@@ -12,4 +12,4 @@ echo "I created this project from my Mac Terminal." >> README.md
 
 cat > hello.py <<'EOF'
 name = "S Thiruma"
-print(f"Hello, {name}. I am learning Git and GitHub.")
+print(f"Hello, {name}. I am learning Git and GitHub In parallel branch.")
